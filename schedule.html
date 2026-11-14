@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Day-wise timetable of sessions and timings at TechNova 2027.">
+  <meta name="theme-color" content="#07070f">
+  <title>Timetable | TechNova 2027</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'dark'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div id="loader"><div class="loader-ring"></div></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a> / <span>Timetable</span></nav>
+        <h1>Event <span class="gradient-text">Timetable</span></h1>
+        <p>Session timings for all three days. During the event, the session happening right now is highlighted as <span class="tag cult">● LIVE</span>.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="container">
+        <div class="tabs reveal" role="tablist" aria-label="Event days"><button class="tab-btn active" role="tab" aria-selected="true" data-tab="day1">Day 1<small>Fri, 12 Mar</small></button><button class="tab-btn" role="tab" aria-selected="false" data-tab="day2">Day 2<small>Sat, 13 Mar</small></button><button class="tab-btn" role="tab" aria-selected="false" data-tab="day3">Day 3<small>Sun, 14 Mar</small></button></div>
+
+        <div class="tab-panel active" id="day1" role="tabpanel">
+          <div class="table-wrap">
+            <table class="timetable">
+              <caption class="sr-only" style="position:absolute;left:-9999px">Day 1 timetable, Fri, 12 Mar 2027</caption>
+              <thead><tr><th>Time</th><th>Session</th><th>Venue</th><th>Type</th></tr></thead>
+              <tbody>
+              <tr data-start="2027-03-12T08:00:00+05:30" data-end="2027-03-12T09:00:00+05:30"><td class="time">08:00 AM – 09:00 AM</td><td>Registration & Welcome Kit Collection</td><td>Help Desk, Main Gate</td><td><span class="tag gen">General</span></td></tr>
+              <tr data-start="2027-03-12T09:00:00+05:30" data-end="2027-03-12T10:00:00+05:30"><td class="time">09:00 AM – 10:00 AM</td><td>Inauguration Ceremony & Lamp Lighting (Chief Guest: Prof. Rakesh Verma)</td><td>Main Auditorium</td><td><span class="tag keynote">Ceremony</span></td></tr>
+              <tr data-start="2027-03-12T10:00:00+05:30" data-end="2027-03-12T11:00:00+05:30"><td class="time">10:00 AM – 11:00 AM</td><td>Keynote: "AI that Understands India" by Dr. Meera Raghavan</td><td>Main Auditorium</td><td><span class="tag keynote">Keynote</span></td></tr>
+              <tr data-start="2027-03-12T11:00:00+05:30" data-end="2027-03-12T11:30:00+05:30"><td class="time">11:00 AM – 11:30 AM</td><td>Networking Tea Break</td><td>Food Court</td><td><span class="tag gen">Break</span></td></tr>
+              <tr data-start="2027-03-12T11:30:00+05:30" data-end="2027-03-12T13:30:00+05:30"><td class="time">11:30 AM – 01:30 PM</td><td>CodeWars: Round 1 (MCQ Sprint) & Round 2 (Algorithms)</td><td>Lab Complex</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-12T12:00:00+05:30" data-end="2027-03-12T23:59:00+05:30"><td class="time">12:00 PM – 11:59 PM</td><td>HackNova 36 Begins: Problem Statements Released</td><td>Innovation Block</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-12T13:30:00+05:30" data-end="2027-03-12T14:30:00+05:30"><td class="time">01:30 PM – 02:30 PM</td><td>Lunch</td><td>Food Court</td><td><span class="tag gen">Break</span></td></tr>
+              <tr data-start="2027-03-12T14:30:00+05:30" data-end="2027-03-12T16:30:00+05:30"><td class="time">02:30 PM – 04:30 PM</td><td>Workshop: IoT with ESP32 & Cloud Dashboards</td><td>Electronics Lab</td><td><span class="tag work">Workshop</span></td></tr>
+              <tr data-start="2027-03-12T17:00:00+05:30" data-end="2027-03-12T18:00:00+05:30"><td class="time">05:00 PM – 06:00 PM</td><td>CodeWars Grand Finale (Live on Stage)</td><td>Main Auditorium</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-12T19:00:00+05:30" data-end="2027-03-12T21:00:00+05:30"><td class="time">07:00 PM – 09:00 PM</td><td>Open Mic & Acoustic Night</td><td>Amphitheatre</td><td><span class="tag cult">Cultural</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-panel" id="day2" role="tabpanel">
+          <div class="table-wrap">
+            <table class="timetable">
+              <caption class="sr-only" style="position:absolute;left:-9999px">Day 2 timetable, Sat, 13 Mar 2027</caption>
+              <thead><tr><th>Time</th><th>Session</th><th>Venue</th><th>Type</th></tr></thead>
+              <tbody>
+              <tr data-start="2027-03-13T09:00:00+05:30" data-end="2027-03-13T11:00:00+05:30"><td class="time">09:00 AM – 11:00 AM</td><td>RoboWars: League Matches</td><td>Open Arena</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-13T09:30:00+05:30" data-end="2027-03-13T13:30:00+05:30"><td class="time">09:30 AM – 01:30 PM</td><td>UI/UX Design Sprint</td><td>Design Studio</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-13T11:30:00+05:30" data-end="2027-03-13T12:30:00+05:30"><td class="time">11:30 AM – 12:30 PM</td><td>Talk: "From Dorm Room to Low Earth Orbit" by Arjun Malhotra</td><td>Main Auditorium</td><td><span class="tag keynote">Keynote</span></td></tr>
+              <tr data-start="2027-03-13T12:30:00+05:30" data-end="2027-03-13T13:30:00+05:30"><td class="time">12:30 PM – 01:30 PM</td><td>Panel: Careers in Deep Tech (Alumni & Recruiters)</td><td>Seminar Hall</td><td><span class="tag keynote">Panel</span></td></tr>
+              <tr data-start="2027-03-13T13:30:00+05:30" data-end="2027-03-13T14:00:00+05:30"><td class="time">01:30 PM – 02:00 PM</td><td>Lunch</td><td>Food Court</td><td><span class="tag gen">Break</span></td></tr>
+              <tr data-start="2027-03-13T14:00:00+05:30" data-end="2027-03-13T17:00:00+05:30"><td class="time">02:00 PM – 05:00 PM</td><td>Workshop: GenAI & LLM Apps with Karan Joshi</td><td>Lab Complex</td><td><span class="tag work">Workshop</span></td></tr>
+              <tr data-start="2027-03-13T14:00:00+05:30" data-end="2027-03-13T17:00:00+05:30"><td class="time">02:00 PM – 05:00 PM</td><td>Ideathon: Shark Tank Edition (Pitches)</td><td>Seminar Hall</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-13T15:00:00+05:30" data-end="2027-03-13T18:00:00+05:30"><td class="time">03:00 PM – 06:00 PM</td><td>RoboWars: Knockouts & Final</td><td>Open Arena</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-13T16:00:00+05:30" data-end="2027-03-13T20:00:00+05:30"><td class="time">04:00 PM – 08:00 PM</td><td>Gaming Arena: Valorant & FIFA Group Stage</td><td>E-Sports Hall</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-13T19:00:00+05:30" data-end="2027-03-13T21:30:00+05:30"><td class="time">07:00 PM – 09:30 PM</td><td>DJ Night & Tech Expo Walkthrough</td><td>Central Lawn</td><td><span class="tag cult">Cultural</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-panel" id="day3" role="tabpanel">
+          <div class="table-wrap">
+            <table class="timetable">
+              <caption class="sr-only" style="position:absolute;left:-9999px">Day 3 timetable, Sun, 14 Mar 2027</caption>
+              <thead><tr><th>Time</th><th>Session</th><th>Venue</th><th>Type</th></tr></thead>
+              <tbody>
+              <tr data-start="2027-03-14T09:00:00+05:30" data-end="2027-03-14T10:00:00+05:30"><td class="time">09:00 AM – 10:00 AM</td><td>HackNova 36 Ends: Code Freeze</td><td>Innovation Block</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-14T10:00:00+05:30" data-end="2027-03-14T11:00:00+05:30"><td class="time">10:00 AM – 11:00 AM</td><td>Keynote: "Scaling to 100 Million Users" by Priya Nair</td><td>Main Auditorium</td><td><span class="tag keynote">Keynote</span></td></tr>
+              <tr data-start="2027-03-14T11:00:00+05:30" data-end="2027-03-14T13:00:00+05:30"><td class="time">11:00 AM – 01:00 PM</td><td>HackNova Final Demos & Judging</td><td>Innovation Block</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-14T11:00:00+05:30" data-end="2027-03-14T13:00:00+05:30"><td class="time">11:00 AM – 01:00 PM</td><td>Mind Matrix Tech Quiz: Prelims & Finals</td><td>Main Auditorium</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-14T13:00:00+05:30" data-end="2027-03-14T14:00:00+05:30"><td class="time">01:00 PM – 02:00 PM</td><td>Lunch</td><td>Food Court</td><td><span class="tag gen">Break</span></td></tr>
+              <tr data-start="2027-03-14T14:00:00+05:30" data-end="2027-03-14T16:00:00+05:30"><td class="time">02:00 PM – 04:00 PM</td><td>Gaming Arena Grand Finals (Live Stream)</td><td>E-Sports Hall</td><td><span class="tag comp">Competition</span></td></tr>
+              <tr data-start="2027-03-14T16:30:00+05:30" data-end="2027-03-14T18:00:00+05:30"><td class="time">04:30 PM – 06:00 PM</td><td>Valedictory & Prize Distribution</td><td>Main Auditorium</td><td><span class="tag keynote">Ceremony</span></td></tr>
+              <tr data-start="2027-03-14T19:00:00+05:30" data-end="2027-03-14T21:00:00+05:30"><td class="time">07:00 PM – 09:00 PM</td><td>Star Night: Live Band Performance</td><td>Central Lawn</td><td><span class="tag cult">Cultural</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="filters reveal" style="margin-top:28px;margin-bottom:0;gap:14px">
+          <span class="tag keynote">Keynote / Ceremony</span><span class="tag comp">Competition</span><span class="tag work">Workshop</span><span class="tag cult">Cultural</span><span class="tag gen">General</span>
+        </div>
+        <div class="hero-cta reveal" style="margin-top:34px">
+          <button class="btn btn-primary" data-ics><i class="fa-regular fa-calendar-plus"></i> Add TechNova to my calendar</button>
+          <button class="btn btn-ghost" data-print onclick="window.print()"><i class="fa-solid fa-print"></i> Print timetable</button>
+        </div>
+        <p style="text-align:center;color:var(--muted);font-size:.85rem;margin-top:18px">All times are in IST. The schedule may change slightly, and any updates will be emailed to registered participants.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

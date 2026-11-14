@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for TechNova 2027 events and workshops.">
+  <meta name="theme-color" content="#07070f">
+  <title>Register | TechNova 2027</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'dark'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div id="loader"><div class="loader-ring"></div></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a> / <span>Register</span></nav>
+        <h1>Register for <span class="gradient-text">TechNova</span></h1>
+        <p>Fill in your details to reserve your place. It takes under 2 minutes, and registration is free for students.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="container" style="max-width:900px">
+        <div class="deadline-banner reveal" style="margin-bottom:26px">
+          <div class="dl-left">
+            <div class="dl-icon"><i class="fa-solid fa-hourglass-half"></i></div>
+            <div><strong>Registration closes: <span data-reg-close>1 March 2027, 11:59 PM</span></strong><small>Time remaining: <span data-countdown="reg">--</span></small></div>
+          </div>
+        </div>
+
+        <div class="card form-card reveal">
+          <div class="closed-note"><strong><i class="fa-solid fa-lock"></i> Registrations are closed.</strong> The deadline has passed. Please contact the <a href="contact.html" style="color:var(--secondary)">coordinators</a> for queries.</div>
+
+          <div class="progress-label"><span>Form completion</span><span id="formPct">0%</span></div>
+          <div class="form-steps"><span><i id="formProgress"></i></span></div>
+
+          <div class="demo-note" role="note"><i class="fa-solid fa-circle-info"></i><span><strong>Demo form.</strong> This is a student project. Nothing you enter is sent or stored anywhere except in your own browser, and no real registration is made.</span></div>
+
+          <form id="regForm" novalidate>
+            <div class="form-grid">
+              <div class="field full" data-field="fullName">
+                <label for="fullName">Full name <span class="req">*</span></label>
+                <div class="input-wrap"><input type="text" id="fullName" name="fullName" placeholder="e.g. Ananya Sharma" autocomplete="name" required><i class="fa-regular fa-user"></i></div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="email">
+                <label for="email">Email address <span class="req">*</span></label>
+                <div class="input-wrap"><input type="email" id="email" name="email" placeholder="you@college.edu" autocomplete="email" inputmode="email" required><i class="fa-regular fa-envelope"></i></div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="phone">
+                <label for="phone">Mobile number <span class="req">*</span></label>
+                <div class="input-wrap"><input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" maxlength="14" required><i class="fa-solid fa-mobile-screen"></i></div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="dob">
+                <label for="dob">Date of birth <span class="req">*</span></label>
+                <div class="input-wrap"><input type="date" id="dob" name="dob" required><i class="fa-regular fa-calendar"></i></div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="gender">
+                <label id="genderLbl">Gender <span class="req">*</span></label>
+                <div class="radio-group" role="radiogroup" aria-labelledby="genderLbl">
+                  <label class="radio-pill"><input type="radio" name="gender" value="female"><span>Female</span></label>
+                  <label class="radio-pill"><input type="radio" name="gender" value="male"><span>Male</span></label>
+                  <label class="radio-pill"><input type="radio" name="gender" value="other"><span>Other</span></label>
+                </div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="college">
+                <label for="college">College / Institution <span class="req">*</span></label>
+                <div class="input-wrap"><input type="text" id="college" name="college" placeholder="Your college name" autocomplete="organization" required><i class="fa-solid fa-building-columns"></i></div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="course">
+                <label for="course">Year of study <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <select id="course" name="course" required>
+                    <option value="">Select your year</option>
+                    <option>1st Year (UG)</option><option>2nd Year (UG)</option><option>3rd Year (UG)</option><option>4th Year (UG)</option>
+                    <option>Postgraduate</option><option>Diploma</option>
+                  </select><i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="event">
+                <label for="event">Choose event / activity <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <select id="event" name="event" required>
+                    <option value="">Select an event</option>
+                    <optgroup label="Competitions">
+                      <option value="hackathon">HackNova 36 (Hackathon)</option>
+                      <option value="codewars">CodeWars (Competitive Coding)</option>
+                      <option value="robowars">RoboWars</option>
+                      <option value="ideathon">Ideathon: Shark Tank Edition</option>
+                      <option value="design">UI/UX Design Sprint</option>
+                      <option value="quiz">Mind Matrix Tech Quiz</option>
+                      <option value="gaming">Gaming Arena</option>
+                      <option value="photography">Lens &amp; Light Photography</option>
+                    </optgroup>
+                    <optgroup label="Workshops">
+                      <option value="workshop">GenAI &amp; LLM Apps Workshop</option>
+                    </optgroup>
+                  </select><i class="fa-solid fa-trophy"></i>
+                </div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="teamSize">
+                <label for="teamSize">Team size <span class="req">*</span></label>
+                <div class="input-wrap"><select id="teamSize" name="teamSize" required><option value="">Select team size</option></select><i class="fa-solid fa-users"></i></div>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="accommodation">Need accommodation?</label>
+                <div class="input-wrap"><select id="accommodation" name="accommodation"><option>No</option><option>Yes (&#8377;300 per night)</option></select><i class="fa-solid fa-bed"></i></div>
+              </div>
+
+              <div class="field full">
+                <label for="notes">Anything else we should know? <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+                <textarea id="notes" name="notes" placeholder="Team member names, dietary needs, accessibility requirements..."></textarea>
+              </div>
+
+              <div class="field full" data-field="agree">
+                <label class="check"><input type="checkbox" id="agree" name="agree"> <span>I have read and agree to the <a href="guidelines.html" target="_blank">participation guidelines</a> and code of conduct. <span class="req">*</span></span></label>
+                <span class="error" aria-live="polite"></span>
+              </div>
+
+              <div class="full" style="display:flex;gap:12px;flex-wrap:wrap">
+                <button type="submit" class="btn btn-primary" style="flex:1"><i class="fa-solid fa-paper-plane"></i> Submit Registration</button>
+                <button type="reset" class="btn btn-ghost"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+              </div>
+            </div>
+          </form>
+        </div>
+        <p style="text-align:center;color:var(--muted);font-size:.85rem;margin-top:16px">Fields marked <span style="color:var(--danger)">*</span> are required. Your data is only used for event communication.</p>
+      </div>
+    </section>
+
+    <!-- Confirmation modal -->
+    <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+      <div class="modal-box">
+        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+        <h2 id="successTitle">You're in, <span id="modalName" class="gradient-text">friend</span>! &#127881;</h2>
+        <p style="color:var(--muted);margin-top:8px">Your demo registration is complete. On a live event site you would now receive a confirmation email with your entry QR code. This student project sends no emails.</p>
+        <div class="ticket" id="ticket"></div>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-ics><i class="fa-regular fa-calendar-plus"></i> Add to calendar</button>
+          <button class="btn btn-ghost" data-close-modal>Done</button>
+        </div>
+        <p style="margin-top:16px;font-size:.85rem"><a href="index.html" style="color:var(--secondary)"><i class="fa-solid fa-house"></i> Back to event home</a></p>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

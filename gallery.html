@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photo gallery from previous editions of TechNova.">
+  <meta name="theme-color" content="#07070f">
+  <title>Gallery | TechNova 2027</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'dark'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div id="loader"><div class="loader-ring"></div></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a> / <span>Gallery</span></nav>
+        <h1>Memories from <span class="gradient-text">past editions</span></h1>
+        <p>Highlights from TechNova 2025 and 2026 at Graphic Era, Dehradun. Click any photo to open it full screen, then use the arrow keys or swipe to browse.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="container">
+        <div class="filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="2026">2026</button>
+          <button class="filter-btn" data-filter="2025">2025</button>
+          <button class="filter-btn" data-filter="hack">Hackathon</button>
+          <button class="filter-btn" data-filter="robo">Robotics</button>
+          <button class="filter-btn" data-filter="cult">Cultural</button>
+        </div>
+        <div class="gallery">
+          <figure class="g-item reveal" data-cat="2026">
+            <img src="images/opening-ceremony.jpg" alt="Opening Ceremony 2026" loading="lazy">
+            <figcaption><strong>Opening Ceremony 2026</strong><small>Over 1,500 students packed the auditorium for the inauguration of TechNova 2026.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="hack">
+            <img src="images/hacknova-hall.jpg" alt="HackNova 2026: The Hack Hall" loading="lazy">
+            <figcaption><strong>HackNova 2026: The Hack Hall</strong><small>120 teams coding side by side through the 36-hour hackathon.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="robo">
+            <img src="images/robotics-expo.jpg" alt="Robotics Expo 2026" loading="lazy">
+            <figcaption><strong>Robotics Expo 2026</strong><small>A humanoid robot greeting visitors at the tech expo.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="2025">
+            <img src="images/keynote-2025.jpg" alt="Keynote Session 2025" loading="lazy">
+            <figcaption><strong>Keynote Session 2025</strong><small>An industry leader on the future of AI and product design in India.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="cult">
+            <img src="images/star-night.jpg" alt="Star Night 2026" loading="lazy">
+            <figcaption><strong>Star Night 2026</strong><small>A live band closed the fest in front of 3,000 cheering students.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="hack">
+            <img src="images/hacknova-finalists.jpg" alt="HackNova 2025 Finalists" loading="lazy">
+            <figcaption><strong>HackNova 2025 Finalists</strong><small>Team ByteBusters refining their flood-alert IoT system before the final demo.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="2025">
+            <img src="images/cloud-workshop.jpg" alt="Cloud Computing Workshop 2025" loading="lazy">
+            <figcaption><strong>Cloud Computing Workshop 2025</strong><small>A hands-on cloud deployment session with 120 participants.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="cult">
+            <img src="images/dance-faceoff.jpg" alt="Cultural Night: Dance Face-off" loading="lazy">
+            <figcaption><strong>Cultural Night: Dance Face-off</strong><small>The inter-college dance battle lit up the main stage.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="robo">
+            <img src="images/robowars-design.jpg" alt="RoboWars: Design Pit" loading="lazy">
+            <figcaption><strong>RoboWars: Design Pit</strong><small>Teams finalising their combat-bot blueprints before the safety check.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="2026">
+            <img src="images/prize-night.jpg" alt="Prize Distribution 2026" loading="lazy">
+            <figcaption><strong>Prize Distribution 2026</strong><small>Confetti everywhere as winners took home over ₹4.5 lakh in prizes.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="hack">
+            <img src="images/mentor-connect.jpg" alt="Mentor Connect" loading="lazy">
+            <figcaption><strong>Mentor Connect</strong><small>Industry mentors helping a team debug at 2 AM.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="cult">
+            <img src="images/dj-night.jpg" alt="DJ Night 2025" loading="lazy">
+            <figcaption><strong>DJ Night 2025</strong><small>Lasers, beats and a packed central lawn on Day 2.</small></figcaption>
+          </figure>
+          <figure class="g-item reveal" data-cat="2026">
+            <img src="images/tech-expo.jpg" alt="Tech Expo 2026" loading="lazy">
+            <figcaption><strong>Tech Expo 2026</strong><small>Thousands of visitors explored student projects and startup stalls.</small></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <span class="lb-count"></span>
+      <button class="lb-btn lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lb-btn lb-prev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+      <img src="" alt="">
+      <div class="lb-caption"></div>
+      <button class="lb-btn lb-next" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

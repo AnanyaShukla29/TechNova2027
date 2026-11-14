@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Venue, dates, map and travel information for TechNova 2027.">
+  <meta name="theme-color" content="#07070f">
+  <title>Venue &amp; Dates | TechNova 2027</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'dark'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div id="loader"><div class="loader-ring"></div></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a> / <span>Venue &amp; Dates</span></nav>
+        <h1>Venue &amp; <span class="gradient-text">Dates</span></h1>
+        <p>Where and when TechNova 2027 takes place, and how to get there.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="container">
+        <div class="date-cards">
+          <div class="card date-card reveal"><div class="day gradient-text">12</div><div class="month">March 2027</div><p style="margin-top:8px">Friday · Day 1<br>Inauguration &amp; Code Day</p></div>
+          <div class="card date-card reveal d1"><div class="day gradient-text">13</div><div class="month">March 2027</div><p style="margin-top:8px">Saturday · Day 2<br>Build &amp; Battle Day</p></div>
+          <div class="card date-card reveal d2"><div class="day gradient-text">14</div><div class="month">March 2027</div><p style="margin-top:8px">Sunday · Day 3<br>Finale &amp; Cultural Night</p></div>
+        </div>
+
+        <div class="deadline-banner reveal" style="margin-top:26px">
+          <div class="dl-left">
+            <div class="dl-icon"><i class="fa-solid fa-calendar-xmark"></i></div>
+            <div><strong>Registration closing date: <span data-reg-close>1 March 2027, 11:59 PM</span></strong><small><span data-reg-days></span> · Time remaining: <span data-countdown="reg">--</span></small></div>
+          </div>
+          <button class="btn btn-primary" data-ics><i class="fa-regular fa-calendar-plus"></i> Add to calendar</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid grid-2">
+          <div class="card reveal">
+            <h2 style="font-size:1.6rem;margin-bottom:10px"><i class="fa-solid fa-location-dot gradient-text"></i> The venue</h2>
+            <ul class="info-list">
+              <li><div class="card-icon"><i class="fa-solid fa-building-columns"></i></div><div><strong>Graphic Era (Deemed to be University)</strong><span>566/6 Bell Road, Clement Town, Dehradun, Uttarakhand – 248002</span></div></li>
+              <li><div class="card-icon"><i class="fa-solid fa-masks-theater"></i></div><div><strong>Main Auditorium (1,200 seats)</strong><span>Ceremonies, keynotes, quiz and CodeWars finals</span></div></li>
+              <li><div class="card-icon"><i class="fa-solid fa-microchip"></i></div><div><strong>Innovation Block &amp; Lab Complex</strong><span>Hackathon, workshops and coding rounds (Wi-Fi throughout)</span></div></li>
+              <li><div class="card-icon"><i class="fa-solid fa-robot"></i></div><div><strong>Open Arena &amp; Central Lawn</strong><span>RoboWars, tech expo and cultural nights</span></div></li>
+              <li><div class="card-icon"><i class="fa-regular fa-clock"></i></div><div><strong>Gates open daily at 8:00 AM</strong><span>Carry your college ID and your registration ID (QR)</span></div></li>
+            </ul>
+            <a class="btn btn-ghost" style="margin-top:14px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Graphic+Era+Deemed+to+be+University+Dehradun"><i class="fa-solid fa-diamond-turn-right"></i> Get directions</a>
+          </div>
+          <div class="map-wrap reveal d1">
+            <iframe title="Map showing the venue location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Graphic%20Era%20Deemed%20to%20be%20University%2C%20Dehradun&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Travel &amp; stay</span><h2>Getting <span class="gradient-text">here</span></h2></div>
+        <div class="grid grid-4">
+          <div class="card reveal"><div class="card-icon"><i class="fa-solid fa-plane"></i></div><h3>By Air</h3><p>Jolly Grant Airport, Dehradun is about 35 km away (around 1 hour by cab).</p></div>
+          <div class="card reveal d1"><div class="card-icon"><i class="fa-solid fa-train"></i></div><h3>By Train</h3><p>Dehradun Railway Station is about 7 km away. Free shuttle buses run every 30 minutes.</p></div>
+          <div class="card reveal d2"><div class="card-icon"><i class="fa-solid fa-bus"></i></div><h3>By Road</h3><p>Dehradun ISBT is about 4 km away. Autos and cabs are easily available to Clement Town.</p></div>
+          <div class="card reveal d3"><div class="card-icon"><i class="fa-solid fa-bed"></i></div><h3>Accommodation</h3><p>Hostel stay for outstation participants at ₹300 per night. Book it while you register.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="All events, competitions and workshops at TechNova 2027.">
+  <meta name="theme-color" content="#07070f">
+  <title>Events &amp; Competitions | TechNova 2027</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'dark'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div id="loader"><div class="loader-ring"></div></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html"><i class="fa-solid fa-house"></i> Home</a> / <span>Events</span></nav>
+        <h1>Events &amp; <span class="gradient-text">Competitions</span></h1>
+        <p>Nine flagship events across code, robotics, design, quizzing and gaming, with a combined prize pool of ₹5 lakh.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:10px">
+      <div class="container">
+        <div class="filters reveal" role="toolbar" aria-label="Filter events">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="tech"><i class="fa-solid fa-microchip"></i> Technical</button>
+          <button class="filter-btn" data-filter="robo"><i class="fa-solid fa-robot"></i> Robotics</button>
+          <button class="filter-btn" data-filter="creative"><i class="fa-solid fa-palette"></i> Creative</button>
+          <button class="filter-btn" data-filter="fun"><i class="fa-solid fa-gamepad"></i> Fun &amp; Quiz</button>
+          <button class="filter-btn" data-filter="workshop"><i class="fa-solid fa-chalkboard-user"></i> Workshops</button>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card event-card reveal" data-cat="tech">
+            <div class="ev-top g1"><span class="ev-cat">Technical</span><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="ev-body">
+              <h3>HackNova 36</h3>
+              <p>A 36-hour hackathon with tracks in Smart Campus, HealthTech, FinTech and Climate. Mentors are on the floor around the clock.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-users"></i>2–4 members</span><span><i class="fa-regular fa-calendar"></i>Day 1 → Day 3</span><span><i class="fa-solid fa-location-dot"></i>Innovation Block</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹1,50,000</span><a href="register.html?event=hackathon" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal d1" data-cat="tech">
+            <div class="ev-top g3"><span class="ev-cat">Coding</span><i class="fa-solid fa-code"></i></div>
+            <div class="ev-body">
+              <h3>CodeWars</h3>
+              <p>Competitive programming in three rounds: an MCQ sprint, an algorithm round and a live on-stage final. Any language is allowed.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-user"></i>Solo</span><span><i class="fa-regular fa-calendar"></i>Day 1</span><span><i class="fa-solid fa-location-dot"></i>Lab Complex</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹50,000</span><a href="register.html?event=codewars" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal d2" data-cat="robo">
+            <div class="ev-top g2"><span class="ev-cat">Robotics</span><i class="fa-solid fa-robot"></i></div>
+            <div class="ev-body">
+              <h3>RoboWars</h3>
+              <p>Wireless combat robots of up to 15 kg battle in a polycarbonate arena. Knock out, immobilise or outscore your opponent.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-users"></i>2–5 members</span><span><i class="fa-regular fa-calendar"></i>Day 2</span><span><i class="fa-solid fa-location-dot"></i>Open Arena</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹1,00,000</span><a href="register.html?event=robowars" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal" data-cat="tech creative">
+            <div class="ev-top g4"><span class="ev-cat">Startup</span><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="ev-body">
+              <h3>Ideathon: Shark Tank Edition</h3>
+              <p>Pitch your startup idea to a panel of real investors and incubators. The best idea gets incubation support.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-users"></i>2–4 members</span><span><i class="fa-regular fa-calendar"></i>Day 2</span><span><i class="fa-solid fa-location-dot"></i>Seminar Hall</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹60,000</span><a href="register.html?event=ideathon" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal d1" data-cat="creative">
+            <div class="ev-top g5"><span class="ev-cat">Design</span><i class="fa-solid fa-pen-ruler"></i></div>
+            <div class="ev-body">
+              <h3>UI/UX Design Sprint</h3>
+              <p>You get a problem statement and 4 hours to design a polished app prototype. Figma is recommended.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-user"></i>Solo</span><span><i class="fa-regular fa-calendar"></i>Day 2</span><span><i class="fa-solid fa-location-dot"></i>Design Studio</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹30,000</span><a href="register.html?event=design" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal d2" data-cat="fun">
+            <div class="ev-top g6"><span class="ev-cat">Quiz</span><i class="fa-solid fa-brain"></i></div>
+            <div class="ev-body">
+              <h3>Tech Quiz: Mind Matrix</h3>
+              <p>Questions on technology, startups, sci-fi and internet culture. A written prelim leads to a buzzer final on stage.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-users"></i>Teams of 2</span><span><i class="fa-regular fa-calendar"></i>Day 3</span><span><i class="fa-solid fa-location-dot"></i>Main Auditorium</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹25,000</span><a href="register.html?event=quiz" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal" data-cat="fun">
+            <div class="ev-top g2"><span class="ev-cat">E-Sports</span><i class="fa-solid fa-gamepad"></i></div>
+            <div class="ev-body">
+              <h3>Gaming Arena</h3>
+              <p>Tournaments in Valorant (5v5) and FIFA (1v1), played on a big screen with live commentary.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-users"></i>1–5 members</span><span><i class="fa-regular fa-calendar"></i>Day 2–3</span><span><i class="fa-solid fa-location-dot"></i>E-Sports Hall</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹40,000</span><a href="register.html?event=gaming" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal d1" data-cat="creative fun">
+            <div class="ev-top g4"><span class="ev-cat">Photography</span><i class="fa-solid fa-camera-retro"></i></div>
+            <div class="ev-body">
+              <h3>Lens &amp; Light</h3>
+              <p>Capture the spirit of TechNova over three days. Entries are judged on storytelling, composition and creativity.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-user"></i>Solo</span><span><i class="fa-regular fa-calendar"></i>All 3 days</span><span><i class="fa-solid fa-location-dot"></i>Campus-wide</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹15,000</span><a href="register.html?event=photography" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+
+          <article class="card event-card reveal d2" data-cat="workshop">
+            <div class="ev-top g1"><span class="ev-cat">Workshop</span><i class="fa-solid fa-chalkboard-user"></i></div>
+            <div class="ev-body">
+              <h3>GenAI &amp; LLM Apps Workshop</h3>
+              <p>A hands-on session building a chatbot with large language models, retrieval and prompt engineering. Bring your laptop.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-user"></i>Individual</span><span><i class="fa-regular fa-calendar"></i>Day 2</span><span><i class="fa-solid fa-certificate"></i>Certificate</span></div>
+              <div class="ev-foot"><span class="ev-prize" style="color:var(--success)">Free · 120 seats</span><a href="register.html?event=workshop" class="btn btn-primary btn-sm">Register</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="callout reveal" style="margin-top:40px">
+          <i class="fa-solid fa-circle-info"></i>
+          <div><strong>Before you register,</strong> read the <a href="guidelines.html" style="color:var(--secondary)">participation guidelines</a>. Each participant may register for one competition, plus the workshop.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

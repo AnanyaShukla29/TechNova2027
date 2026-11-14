@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechNova 2027 — national-level techno-cultural fest at Graphic Era (Deemed to be University). 12–14 March 2027.">
+  <meta name="theme-color" content="#07070f">
+  <title>TechNova 2027 | Home</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'dark'}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <div id="loader"><div class="loader-ring"></div></div>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- ===== HERO: name, theme, summary ===== -->
+    <section class="hero" id="home">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="container">
+        <span class="badge reveal"><span class="dot"></span> Registrations open · closes <strong data-reg-close>1 March 2027</strong></span>
+        <h1 class="reveal d1">Tech<span class="gradient-text">Nova</span> 2027</h1>
+        <p class="theme-line reveal d2">Theme: <strong class="gradient-text">"Innovate. Integrate. Inspire."</strong></p>
+        <p class="theme-line reveal d2" style="color:var(--muted);font-size:1.05rem">Where ideas meet <span class="typed" data-words='["Artificial Intelligence","Robotics","Sustainability","Design","Code"]'></span></p>
+        <p class="summary reveal d3">
+          A three-day national-level techno-cultural fest bringing together 2,000+ students from across India for
+          hackathons, robotics battles, expert keynotes, hands-on workshops and electrifying cultural nights,
+          all built around using technology to solve real problems.
+        </p>
+        <div class="hero-cta reveal d3">
+          <a href="register.html" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Register Now</a>
+          <a href="events.html" class="btn btn-ghost"><i class="fa-solid fa-trophy"></i> Explore Events</a>
+        </div>
+
+        <div class="countdown reveal" data-countdown="event" aria-label="Countdown to event"></div>
+        <p style="color:var(--muted);font-size:.85rem" class="reveal">until the opening ceremony</p>
+
+        <div class="hero-meta reveal">
+          <span><i class="fa-regular fa-calendar"></i>12 – 14 March 2027</span>
+          <span><i class="fa-solid fa-location-dot"></i>Graphic Era (Deemed to be University), Dehradun</span>
+          <span><i class="fa-solid fa-ticket"></i>Free entry for registered students</span>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span><i class="fa-solid fa-star"></i>36-Hour Hackathon</span><span><i class="fa-solid fa-star"></i>RoboWars Arena</span>
+        <span><i class="fa-solid fa-star"></i>AI Workshops</span><span><i class="fa-solid fa-star"></i>₹5,00,000 Prize Pool</span>
+        <span><i class="fa-solid fa-star"></i>Industry Keynotes</span><span><i class="fa-solid fa-star"></i>Cultural Night</span>
+        <span><i class="fa-solid fa-star"></i>36-Hour Hackathon</span><span><i class="fa-solid fa-star"></i>RoboWars Arena</span>
+        <span><i class="fa-solid fa-star"></i>AI Workshops</span><span><i class="fa-solid fa-star"></i>₹5,00,000 Prize Pool</span>
+        <span><i class="fa-solid fa-star"></i>Industry Keynotes</span><span><i class="fa-solid fa-star"></i>Cultural Night</span>
+      </div>
+    </div>
+
+    <!-- ===== Registration closing date ===== -->
+    <section style="padding-bottom:20px">
+      <div class="container">
+        <div class="deadline-banner reveal">
+          <div class="dl-left">
+            <div class="dl-icon"><i class="fa-solid fa-hourglass-half"></i></div>
+            <div>
+              <strong>Registration closes on <span data-reg-close>1 March 2027, 11:59 PM</span></strong>
+              <small>Time remaining: <span data-countdown="reg">--</span></small>
+            </div>
+          </div>
+          <a href="register.html" class="btn btn-primary">Secure your spot <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Stats ===== -->
+    <section>
+      <div class="container">
+        <div class="stats">
+          <div class="card stat reveal"><div class="num gradient-text" data-count="2000" data-suffix="+">0</div><div class="lbl">Participants</div></div>
+          <div class="card stat reveal d1"><div class="num gradient-text" data-count="25" data-suffix="+">0</div><div class="lbl">Events &amp; Competitions</div></div>
+          <div class="card stat reveal d2"><div class="num gradient-text" data-count="12">0</div><div class="lbl">Expert Speakers</div></div>
+          <div class="card stat reveal d3"><div class="num gradient-text" data-count="5" data-prefix="₹" data-suffix=" Lakh">0</div><div class="lbl">Prize Pool</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Explore (links to every page) ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Explore the fest</span>
+          <h2>Everything you need to <span class="gradient-text">participate</span></h2>
+          <p>Find event details, the timetable, the venue and how to register.</p>
+        </div>
+        <div class="grid grid-4">
+          <a href="about.html" class="card reveal"><div class="card-icon"><i class="fa-solid fa-bullseye"></i></div><h3>Purpose &amp; Schedule</h3><p>Why TechNova exists and how the three days unfold.</p></a>
+          <a href="events.html" class="card reveal d1"><div class="card-icon"><i class="fa-solid fa-trophy"></i></div><h3>Events</h3><p>Hackathon, RoboWars, CodeWars, quiz, design and more.</p></a>
+          <a href="speakers.html" class="card reveal d2"><div class="card-icon"><i class="fa-solid fa-microphone-lines"></i></div><h3>Speakers</h3><p>Meet the founders, researchers and engineers on stage.</p></a>
+          <a href="schedule.html" class="card reveal d3"><div class="card-icon"><i class="fa-solid fa-clock"></i></div><h3>Timetable</h3><p>Session-by-session timings for all three days.</p></a>
+          <a href="venue.html" class="card reveal"><div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div><h3>Venue &amp; Dates</h3><p>Location, map, travel and stay information.</p></a>
+          <a href="gallery.html" class="card reveal d1"><div class="card-icon"><i class="fa-solid fa-images"></i></div><h3>Gallery</h3><p>Photos from TechNova 2025 and 2026.</p></a>
+          <a href="guidelines.html" class="card reveal d2"><div class="card-icon"><i class="fa-solid fa-scale-balanced"></i></div><h3>Guidelines</h3><p>Eligibility, rules and code of conduct.</p></a>
+          <a href="contact.html" class="card reveal d3"><div class="card-icon"><i class="fa-solid fa-headset"></i></div><h3>Coordinators</h3><p>Reach the team, plus answers in our <span style="color:var(--secondary)">FAQ</span>.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured events ===== -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Headline events</span>
+          <h2>Compete. Build. <span class="gradient-text">Win.</span></h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card event-card reveal">
+            <div class="ev-top g1"><span class="ev-cat">Technical</span><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="ev-body"><h3>HackNova 36</h3><p>A 36-hour hackathon to build solutions for smart campuses, health and climate.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-users"></i>2–4 members</span><span><i class="fa-regular fa-calendar"></i>Day 1–2</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹1,50,000</span><a href="register.html?event=hackathon" class="btn btn-ghost btn-sm">Register</a></div></div>
+          </article>
+          <article class="card event-card reveal d1">
+            <div class="ev-top g2"><span class="ev-cat">Robotics</span><i class="fa-solid fa-robot"></i></div>
+            <div class="ev-body"><h3>RoboWars</h3><p>Build a 15 kg combat bot and fight it out in our bulletproof arena.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-users"></i>2–5 members</span><span><i class="fa-regular fa-calendar"></i>Day 2</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹1,00,000</span><a href="register.html?event=robowars" class="btn btn-ghost btn-sm">Register</a></div></div>
+          </article>
+          <article class="card event-card reveal d2">
+            <div class="ev-top g3"><span class="ev-cat">Coding</span><i class="fa-solid fa-code"></i></div>
+            <div class="ev-body"><h3>CodeWars</h3><p>A three-round competitive programming contest of logic, speed and accuracy.</p>
+              <div class="ev-meta"><span><i class="fa-solid fa-user"></i>Solo</span><span><i class="fa-regular fa-calendar"></i>Day 1</span></div>
+              <div class="ev-foot"><span class="ev-prize gradient-text">₹50,000</span><a href="register.html?event=codewars" class="btn btn-ghost btn-sm">Register</a></div></div>
+          </article>
+        </div>
+        <p style="text-align:center;margin-top:30px" class="reveal"><a href="events.html" class="btn btn-ghost">View all events <i class="fa-solid fa-arrow-right"></i></a></p>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section>
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Ready to be part of TechNova 2027?</h2>
+          <p>Registration is free for students. Places are limited, so sign up before <strong data-reg-close>1 March 2027</strong>.</p>
+          <div class="hero-cta">
+            <a href="register.html" class="btn"><i class="fa-solid fa-pen-to-square"></i> Register Now</a>
+            <button class="btn" data-ics><i class="fa-regular fa-calendar-plus"></i> Add to Calendar</button>
+            <button class="btn" data-share><i class="fa-solid fa-share-nodes"></i> Share</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
